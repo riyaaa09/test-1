@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot-managed-runtime/config/v0.0/schema.json",
+  "version": "0.0",
+  "appId": "aa325abd-9be0-46bd-9c7a-12025e07f3d7",
+  "appDisplayName": "Hello World",
+  "environmentId": "e3d01872-c213-ee12-9dc8-b306e7de4884",
+  "repoType": "native",
+  "cloud": "public",
+  "buildPath": "./dist",
+  "buildCommand": "npm run build",
+  "buildEntryPoint": "index.html",
+  "repositoryId": "03db0f4f-304c-422e-b374-338cde4086e9",
+  "connectionReferences": {
+    "609285e7-52ca-4b77-8fb4-b5333d37dfa9": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+      "displayName": "SharePoint",
+      "dataSources": [
+        "ppjohelpdesk"
+      ],
+      "dataSets": {
+        "https://hosholabs.sharepoint.com/sites/ServicesandSolutions": {
+          "dataSources": {
+            "ppjohelpdesk": {
+              "tableName": "91abaee3-7286-446f-84a9-cad3ad936beb"
+            }
+          }
+        }
+      }
+    }
+  }
+}
